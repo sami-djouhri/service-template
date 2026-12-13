@@ -1,6 +1,5 @@
 # service-template
 
-![CI](https://github.com/sami-djouhri/service-template/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/hardened%20container-2496ED?logo=docker&logoColor=white)
